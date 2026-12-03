@@ -16,6 +16,18 @@
   </p>
 </div>
 
+**The problem.** A claimed improvement can be measured on the data that picked it, and the gain disappears the moment the data is held out.
+
+**What you get.**
+
+- One comma-separated contract - a baseline, a candidate and a metric.
+- Held-out measurement: the data that picked the candidate never scores it.
+- Corrects the selection-split gain, so the number is the honest one.
+- Reports wins, losses and ties - a metric that hides ties is hiding something.
+- One static binary, no dependencies.
+- Built for claims about AI and robots, where the held-out split is the usual mistake.
+
+
 HELD measures a candidate against the baseline on data that was **never used to
 pick the candidate**, corrects the selection-split gain for the winner's curse,
 and tells you whether the gain survives — or how much held-out evidence it
